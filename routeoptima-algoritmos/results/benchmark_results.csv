@@ -1,0 +1,21 @@
+n,m,estrategia,tiempo_ms,memoria_kb,costo,optimalidad_pct,estado
+10,45,Dijkstra v2 (Min-Heap),0.0131,1.41,8.78,100.0,OK
+10,45,Voraz (Vecino + Cercano),0.0111,0.83,27.69,31.71,OK
+10,45,DFS con Poda,0.0694,1.94,8.78,100.0,OK
+10,45,Fuerza Bruta,1.9791,1.89,8.78,100.0,OK
+50,225,Dijkstra v2 (Min-Heap),0.0886,7.32,18.54,100.0,OK
+50,225,Voraz (Vecino + Cercano),0.0704,2.93,100.94,18.37,OK
+50,225,DFS con Poda,1.8513,4.73,18.54,100.0,OK
+50,225,Fuerza Bruta,> 15000 (Timeout),N/A,N/A,N/A,TIMEOUT
+100,450,Dijkstra v2 (Min-Heap),0.3114,14.08,41.589999999999996,100.0,OK
+100,450,Voraz (Vecino + Cercano),0.1012,2.93,176.54000000000002,23.56,OK
+100,450,DFS con Poda,17.3613,7.22,41.589999999999996,100.0,OK
+100,450,Fuerza Bruta,> 15000 (Timeout),N/A,N/A,N/A,TIMEOUT
+500,2250,Dijkstra v2 (Min-Heap),0.6475,36.84,23.14,100.0,OK
+500,2250,Voraz (Vecino + Cercano),0.2678,10.87,Sin ruta,0.0,SUBOPTIMO_SIN_RUTA
+500,2250,DFS con Poda,592.5712,57.13,23.14,100.0,OK
+500,2250,Fuerza Bruta,> 15000 (Timeout),N/A,N/A,N/A,TIMEOUT
+1000,4500,Dijkstra v2 (Min-Heap),2.5471,136.75,32.95,100.0,OK
+1000,4500,Voraz (Vecino + Cercano),0.1438,2.93,Sin ruta,0.0,SUBOPTIMO_SIN_RUTA
+1000,4500,DFS con Poda,9575.2456,147.85,32.95,100.0,OK
+1000,4500,Fuerza Bruta,> 15000 (Timeout),N/A,N/A,N/A,TIMEOUT
